@@ -3,9 +3,9 @@
   "version": "2.13.5",
   "scripts": {
     "generate:static": "node ./scripts/generate-currencies.js && prettier --write ./src/lib/currencies.ts",
-    "dev": "../../../node_modules/.bin/vite",
-    "build": "yarn run -T tsup && node ./scripts/generate-types.js",
-    "build:preview": "../../../node_modules/.bin/vite build",
+    "dev": "node init && ../../../node_modules/.bin/vite",
+    "build": "node init && yarn run -T tsup && node ./scripts/generate-types.js",
+    "build:preview": "node init && ../../../node_modules/.bin/vite build",
     "preview": "../../../node_modules/.bin/vite preview",
     "test": "../../../node_modules/.bin/vitest --run",
     "i18n:validate": "node ./scripts/i18n/validate-translation.js",
